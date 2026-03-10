@@ -1,0 +1,122 @@
+/* modal */
+.apiRegModalBackground {
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.705);
+  position: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  top: 50%; /* Center vertically */
+  left: 50%; /* Center horizontally */
+  transform: translate(-50%, -50%); /* Center the modal */
+
+
+  z-index: 9999;
+}
+
+.apiRegModalContainer2{
+  margin: auto;
+  margin-top: 100px;
+  padding: 20px;
+  /* background-color: rgb(255, 255, 255); */
+  background-color: #2F2F2F;
+  width: 85%;
+  max-width: 500px;
+  height: auto;
+  text-align: center;
+}
+
+.titleCloseBtn {
+  height: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+}
+
+.titleCloseBtn button {
+  background-color: transparent;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 0 10px;
+  margin: 0;
+}
+
+.div-select{
+margin: 20px;
+color: #fff;
+
+}
+.div-select .div-select-text{
+font-size: 14px;
+color: #fff;
+}
+.div-select .select1{
+font-size: 14px;
+background-color: transparent;
+}
+.div-select .select1{
+font-size: 14px;
+background-color: transparent;
+}
+.div-select .select1 option{
+font-size: 14px;
+background-color: #2F2F2F;
+}
+
+.apiRegModalContainer2 .input-div{
+display: flex;
+flex-direction: column;
+/* margin: 5px; */
+width: 100%;
+height: 60px;
+align-items: center;
+justify-content: center; 
+}
+
+.apiRegModalContainer2 .input-div input{
+ display: flex;
+flex-direction: column;
+width: 100%;
+height: 40px;
+margin: 0;
+padding: 0 5px;
+align-items: center;
+justify-content: center; /*vertical  */
+border: 0.05px solid rgb(165, 165, 165);
+box-shadow: none;
+border-radius: 5px;
+background-color: #2F2F2F;
+
+}
+
+.submit-div2 button{
+justify-content: center;  
+padding: 0 10px;
+min-width: 100px;
+height: 30px;
+border: none;
+background-color: #10A37F;
+color: #fff;
+font-size: 14px;
+}
+
+.disabled-button {
+  opacity: 0.5; /* Example: reduce opacity */
+  cursor: not-allowed; /* Example: change cursor to indicate not clickable */
+  background-color: lightgray; /* Example: change background color */
+}
+
+.signed-in{
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+.signed-in button{
+  border: none;
+  color: blue;
+}

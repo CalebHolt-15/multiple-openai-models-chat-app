@@ -1,0 +1,47 @@
+.navbar-container {
+  background-color: #070707;
+  padding: 15px;
+  text-align: right;
+  display: flex;
+  justify-content: space-between; 
+  /* box-shadow: rgba(0, 0, 0, 0.05) 0 54px 55px */
+}
+.newAIModel button{
+  padding: 0;
+  margin: 0;
+}
+.select {
+  min-width: 130px;
+  background-color: transparent;
+  margin-left: 10px;
+  padding-left: 10px;
+}
+.select option {
+  background-color: #3c4043;
+}
+
+.navbar-div {
+  display: flex;
+  /* margin-left: 40%; */
+}
+
+.navbar-div p{
+  padding: 0;
+  margin: 0;
+  font-size: 14px;
+}
+.logout-div{
+  display: flex;
+  padding: 0;
+  margin-left: 10px;
+  font-size: 13px;
+  padding-bottom: 5px;
+}
+.logout-div p{
+  padding: 0 5px 0 15px;
+  margin: 0;
+  cursor: pointer;
+}
+.logout .logout-icon{
+  font-size: 19px;
+}
